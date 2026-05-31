@@ -1,0 +1,91 @@
+/* main.css — стиль для сайта "Советы по уборке" */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fefefe;
+    padding: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* Цвета (твой стиль, чуть смягчены для глаз) */
+h1 font[color="1ABD43"],
+.title-green {
+    color: #2a8c3a !important;
+}
+
+h1 font[color="FF4200"],
+.title-orange {
+    color: #dd5500 !important;
+}
+
+h1 font[color="1B30B5"],
+.title-blue {
+    color: #2a5a8c !important;
+}
+
+/* Ограничение ширины для длинных строк */
+center p, 
+center strong p {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.list-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Картинки */
+img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+    margin: 10px auto;
+    display: block;
+}
+
+/* Контейнер для картинок */
+.container {
+    text-align: center;
+}
+
+/* Заголовки */
+h1 {
+    margin: 20px 0 10px 0;
+}
+
+/* Стиль для лайфхаков */
+.tip-box {
+    background-color: #f0f4e8;
+    border-left: 5px solid #2a8c3a;
+    padding: 15px 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 12px;
+}
+
+/* Адаптив для телефонов */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    center p, 
+    center strong p {
+        font-size: 0.95rem;
+    }
+}
